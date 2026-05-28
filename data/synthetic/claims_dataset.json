@@ -1,0 +1,2365 @@
+[
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2026-00142",
+      "pc_ClaimStatus": "4",
+      "pc_ClaimAmount": 4500.0,
+      "pc_ClaimPaid": 0.0,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2026-03-20",
+      "pc_StatementBegin": "2025-06-15",
+      "pc_StatementEnd": "2025-06-15",
+      "pc_PatientLast": "Johnson",
+      "pc_PatientFirst": "Maria",
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "99214",
+          "pcl_ChargedAmount": 4500.0,
+          "pcl_PaidAmount": 0.0,
+          "pcl_AllowedAmount": null,
+          "pcl_ProcedureModifier1": null,
+          "pcl_RemarkCodes": "MA130",
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "29",
+              "pcla_AdjustmentAmount": 4500.0
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2026-00142",
+      "ec_Amount": 4500.0,
+      "ec_PayerName": "Blue Cross Blue Shield",
+      "ec_PayerID": "BCBS-IL",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2025-06-15",
+      "ec_ServiceDateTo": "2025-06-15",
+      "ec_PrincipalDiagnosis": "J06.9",
+      "ec_BillProvNPI": "1234567890",
+      "ec_DelayReasonCode": "",
+      "ec_ClaimFrequency": "1",
+      "ec_SubscriberID": "XYZ123456",
+      "ec_PlaceOfService": "11",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "99214",
+          "cd_Amount": 4500.0,
+          "cd_Quantity": 1,
+          "cd_Modifier1": null,
+          "cd_PlaceOfService": "11",
+          "cd_ServiceDateFrom": "2025-06-15",
+          "cd_DiagPointer1": "1"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2026-00287",
+      "pc_ClaimStatus": "4",
+      "pc_ClaimAmount": 12800.0,
+      "pc_ClaimPaid": 0.0,
+      "pc_InsuranceType": "Medicare",
+      "pc_ReceivedDate": "2026-02-10",
+      "pc_StatementBegin": "2026-01-08",
+      "pc_StatementEnd": "2026-01-08",
+      "pc_PatientLast": "Thompson",
+      "pc_PatientFirst": "Robert",
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "27447",
+          "pcl_ChargedAmount": 12800.0,
+          "pcl_PaidAmount": 0.0,
+          "pcl_AllowedAmount": null,
+          "pcl_ProcedureModifier1": "",
+          "pcl_RemarkCodes": "N20",
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "16",
+              "pcla_AdjustmentAmount": 12800.0
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2026-00287",
+      "ec_Amount": 12800.0,
+      "ec_PayerName": "Medicare Part B",
+      "ec_PayerID": "MEDICARE",
+      "ec_InsuranceType": "Medicare",
+      "ec_ServiceDateFrom": "2026-01-08",
+      "ec_ServiceDateTo": "2026-01-08",
+      "ec_PrincipalDiagnosis": "M17.11",
+      "ec_PriorAuthorization": "AUTH-998877",
+      "ec_BillProvNPI": "9876543210",
+      "ec_TypeOfBill": "131",
+      "ec_ClaimFrequency": "1",
+      "ec_PlaceOfService": "21",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "27447",
+          "cd_Amount": 12800.0,
+          "cd_Quantity": 1,
+          "cd_Modifier1": null,
+          "cd_PlaceOfService": "21",
+          "cd_ServiceDateFrom": "2026-01-08",
+          "cd_DiagPointer1": "1"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2026-00391",
+      "pc_ClaimStatus": "4",
+      "pc_ClaimAmount": 8200.0,
+      "pc_ClaimPaid": 0.0,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2026-03-05",
+      "pc_StatementBegin": "2026-02-20",
+      "pc_StatementEnd": "2026-02-20",
+      "pc_PatientLast": "Williams",
+      "pc_PatientFirst": "Sandra",
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "72148",
+          "pcl_ChargedAmount": 8200.0,
+          "pcl_PaidAmount": 0.0,
+          "pcl_AllowedAmount": null,
+          "pcl_ProcedureModifier1": null,
+          "pcl_RemarkCodes": "N386",
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "50",
+              "pcla_AdjustmentAmount": 8200.0
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2026-00391",
+      "ec_Amount": 8200.0,
+      "ec_PayerName": "Aetna",
+      "ec_PayerID": "AETNA",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2026-02-20",
+      "ec_ServiceDateTo": "2026-02-20",
+      "ec_PrincipalDiagnosis": "M54.5",
+      "ec_Diag2": "M51.16",
+      "ec_PriorAuthorization": "",
+      "ec_BillProvNPI": "5678901234",
+      "ec_RendProvNPI": "5678901234",
+      "ec_RendProvSpecialty": "Radiology",
+      "ec_PlaceOfService": "22",
+      "ec_ClaimFrequency": "1",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "72148",
+          "cd_Amount": 8200.0,
+          "cd_Quantity": 1,
+          "cd_Modifier1": null,
+          "cd_PlaceOfService": "22",
+          "cd_ServiceDateFrom": "2026-02-20",
+          "cd_DiagPointer1": "1"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2026-00455",
+      "pc_ClaimStatus": "4",
+      "pc_ClaimAmount": 3200.0,
+      "pc_ClaimPaid": 0.0,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2026-02-28",
+      "pc_StatementBegin": "2026-01-10",
+      "pc_StatementEnd": "2026-01-10",
+      "pc_PatientLast": "Davis",
+      "pc_PatientFirst": "Michael",
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "99213",
+          "pcl_ChargedAmount": 3200.0,
+          "pcl_PaidAmount": 0.0,
+          "pcl_AllowedAmount": null,
+          "pcl_ProcedureModifier1": null,
+          "pcl_RemarkCodes": null,
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "18",
+              "pcla_AdjustmentAmount": 3200.0
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2026-00455",
+      "ec_Amount": 3200.0,
+      "ec_PayerName": "United Healthcare",
+      "ec_PayerID": "UHC",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2026-01-10",
+      "ec_ServiceDateTo": "2026-01-10",
+      "ec_PrincipalDiagnosis": "J20.9",
+      "ec_BillProvNPI": "1234567890",
+      "ec_ClaimFrequency": "1",
+      "ec_PlaceOfService": "11",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "99213",
+          "cd_Amount": 3200.0,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "11",
+          "cd_ServiceDateFrom": "2026-01-10",
+          "cd_DiagPointer1": "1"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2026-00512",
+      "pc_ClaimStatus": "4",
+      "pc_ClaimAmount": 32500.0,
+      "pc_ClaimPaid": 0.0,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2026-02-15",
+      "pc_StatementBegin": "2026-02-03",
+      "pc_StatementEnd": "2026-02-03",
+      "pc_PatientLast": "Garcia",
+      "pc_PatientFirst": "Elena",
+      "pc_PriorAuthNum": "PA-20260103-778",
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "27130",
+          "pcl_ChargedAmount": 32500.0,
+          "pcl_PaidAmount": 0.0,
+          "pcl_RemarkCodes": "N1",
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "197",
+              "pcla_AdjustmentAmount": 32500.0
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2026-00512",
+      "ec_Amount": 32500.0,
+      "ec_PayerName": "Cigna",
+      "ec_PayerID": "CIGNA",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2026-02-03",
+      "ec_ServiceDateTo": "2026-02-03",
+      "ec_PrincipalDiagnosis": "M16.11",
+      "ec_PriorAuthorization": "PA-20260103-778",
+      "ec_BillProvNPI": "3456789012",
+      "ec_RendProvSpecialty": "Orthopedic Surgery",
+      "ec_PlaceOfService": "21",
+      "ec_ClaimFrequency": "1",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "27130",
+          "cd_Amount": 32500.0,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "21",
+          "cd_ServiceDateFrom": "2026-02-03",
+          "cd_PriorAuthNo": "PA-20260103-778",
+          "cd_DiagPointer1": "1"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2026-00603",
+      "pc_ClaimStatus": "4",
+      "pc_ClaimAmount": 7800.0,
+      "pc_ClaimPaid": 0.0,
+      "pc_InsuranceType": "Medicare",
+      "pc_ReceivedDate": "2026-03-10",
+      "pc_StatementBegin": "2025-05-01",
+      "pc_StatementEnd": "2025-05-01",
+      "pc_PatientLast": "Brown",
+      "pc_PatientFirst": "James",
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "93306",
+          "pcl_ChargedAmount": 7800.0,
+          "pcl_PaidAmount": 0.0,
+          "pcl_RemarkCodes": "MA130",
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "29",
+              "pcla_AdjustmentAmount": 7800.0
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2026-00603",
+      "ec_Amount": 7800.0,
+      "ec_PayerName": "Medicare Part B",
+      "ec_PayerID": "MEDICARE",
+      "ec_InsuranceType": "Medicare",
+      "ec_ServiceDateFrom": "2025-05-01",
+      "ec_PrincipalDiagnosis": "I51.9",
+      "ec_BillProvNPI": "7890123456",
+      "ec_DelayReasonCode": "2",
+      "ec_ClaimFrequency": "1",
+      "ec_PlaceOfService": "22",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "93306",
+          "cd_Amount": 7800.0,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "22",
+          "cd_ServiceDateFrom": "2025-05-01",
+          "cd_DiagPointer1": "1"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2026-00721",
+      "pc_ClaimStatus": "4",
+      "pc_ClaimAmount": 5600.0,
+      "pc_ClaimPaid": 0.0,
+      "pc_InsuranceType": "Medicaid",
+      "pc_ReceivedDate": "2026-03-01",
+      "pc_StatementBegin": "2026-01-20",
+      "pc_StatementEnd": "2026-01-20",
+      "pc_PatientLast": "Martinez",
+      "pc_PatientFirst": "Ana",
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "45378",
+          "pcl_ChargedAmount": 5600.0,
+          "pcl_PaidAmount": 0.0,
+          "pcl_RemarkCodes": null,
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "97",
+              "pcla_AdjustmentAmount": 5600.0
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2026-00721",
+      "ec_Amount": 5600.0,
+      "ec_PayerName": "Medicaid",
+      "ec_PayerID": "MEDICAID-IL",
+      "ec_InsuranceType": "Medicaid",
+      "ec_ServiceDateFrom": "2026-01-20",
+      "ec_PrincipalDiagnosis": "K92.1",
+      "ec_Diag2": "Z12.11",
+      "ec_BillProvNPI": "2345678901",
+      "ec_ClaimFrequency": "7",
+      "ec_PlaceOfService": "22",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "45378",
+          "cd_Amount": 5600.0,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "22",
+          "cd_ServiceDateFrom": "2026-01-20",
+          "cd_DiagPointer1": "1"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2026-00820",
+      "pc_ClaimStatus": "1",
+      "pc_ClaimAmount": 3500.0,
+      "pc_ClaimPaid": 2800.0,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2026-01-15",
+      "pc_StatementBegin": "2026-01-05",
+      "pc_StatementEnd": "2026-01-05",
+      "pc_PatientLast": "Lee",
+      "pc_PatientFirst": "Jennifer",
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "99213",
+          "pcl_ChargedAmount": 3500.0,
+          "pcl_PaidAmount": 2800.0,
+          "pcl_AllowedAmount": 2800.0,
+          "pcl_ProcedureModifier1": "25",
+          "pcl_RemarkCodes": null,
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "45",
+              "pcla_AdjustmentAmount": 700.0
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2026-00820",
+      "ec_Amount": 3500.0,
+      "ec_PayerName": "United Healthcare",
+      "ec_PayerID": "UHC",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2026-01-05",
+      "ec_PrincipalDiagnosis": "J20.9",
+      "ec_BillProvNPI": "1234567890",
+      "ec_ClaimFrequency": "1",
+      "ec_PlaceOfService": "11",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "99213",
+          "cd_Amount": 3500.0,
+          "cd_Quantity": 1,
+          "cd_Modifier1": "25",
+          "cd_PlaceOfService": "11",
+          "cd_ServiceDateFrom": "2026-01-05",
+          "cd_DiagPointer1": "1"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2025-10000",
+      "pc_ClaimStatus": "4",
+      "pc_ClaimAmount": 316.75,
+      "pc_ClaimPaid": 0.0,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2025-12-08",
+      "pc_StatementBegin": "2025-11-24",
+      "pc_StatementEnd": "2025-11-24",
+      "pc_PatientLast": "Patient0",
+      "pc_PatientFirst": "Test",
+      "pc_PriorAuthNum": null,
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "99213",
+          "pcl_ChargedAmount": 316.75,
+          "pcl_PaidAmount": 0.0,
+          "pcl_AllowedAmount": null,
+          "pcl_ProcedureModifier1": null,
+          "pcl_RemarkCodes": null,
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "4",
+              "pcla_AdjustmentAmount": 316.75
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2025-10000",
+      "ec_Amount": 316.75,
+      "ec_PayerName": "Blue Cross Blue Shield",
+      "ec_PayerID": "BCBS-TX",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2025-11-24",
+      "ec_ServiceDateTo": "2025-11-24",
+      "ec_PrincipalDiagnosis": "M54.5",
+      "ec_BillProvNPI": "2181241943",
+      "ec_PriorAuthorization": null,
+      "ec_PlaceOfService": "11",
+      "ec_ClaimFrequency": "1",
+      "ec_DelayReasonCode": null,
+      "ec_SubscriberID": "MBR334053",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "99213",
+          "cd_Amount": 316.75,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "11",
+          "cd_ServiceDateFrom": "2025-11-24",
+          "cd_DiagPointer1": "1",
+          "cd_PriorAuthNo": null
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2025-10001",
+      "pc_ClaimStatus": "4",
+      "pc_ClaimAmount": 506.27,
+      "pc_ClaimPaid": 0.0,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2025-05-06",
+      "pc_StatementBegin": "2025-03-13",
+      "pc_StatementEnd": "2025-03-13",
+      "pc_PatientLast": "Patient1",
+      "pc_PatientFirst": "Test",
+      "pc_PriorAuthNum": null,
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "99214",
+          "pcl_ChargedAmount": 506.27,
+          "pcl_PaidAmount": 0.0,
+          "pcl_AllowedAmount": null,
+          "pcl_ProcedureModifier1": null,
+          "pcl_RemarkCodes": "N20",
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "16",
+              "pcla_AdjustmentAmount": 506.27
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2025-10001",
+      "ec_Amount": 506.27,
+      "ec_PayerName": "Aetna",
+      "ec_PayerID": "AETNA",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2025-03-13",
+      "ec_ServiceDateTo": "2025-03-13",
+      "ec_PrincipalDiagnosis": "M17.11",
+      "ec_BillProvNPI": "3342331444",
+      "ec_PriorAuthorization": null,
+      "ec_PlaceOfService": "11",
+      "ec_ClaimFrequency": "1",
+      "ec_DelayReasonCode": null,
+      "ec_SubscriberID": "MBR719176",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "99214",
+          "cd_Amount": 506.27,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "11",
+          "cd_ServiceDateFrom": "2025-03-13",
+          "cd_DiagPointer1": "1",
+          "cd_PriorAuthNo": null
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2025-10002",
+      "pc_ClaimStatus": "4",
+      "pc_ClaimAmount": 679.47,
+      "pc_ClaimPaid": 0.0,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2025-08-14",
+      "pc_StatementBegin": "2025-08-05",
+      "pc_StatementEnd": "2025-08-05",
+      "pc_PatientLast": "Patient2",
+      "pc_PatientFirst": "Test",
+      "pc_PriorAuthNum": null,
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "99215",
+          "pcl_ChargedAmount": 679.47,
+          "pcl_PaidAmount": 0.0,
+          "pcl_AllowedAmount": null,
+          "pcl_ProcedureModifier1": null,
+          "pcl_RemarkCodes": "N245",
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "16",
+              "pcla_AdjustmentAmount": 679.47
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2025-10002",
+      "ec_Amount": 679.47,
+      "ec_PayerName": "United Healthcare",
+      "ec_PayerID": "UHC",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2025-08-05",
+      "ec_ServiceDateTo": "2025-08-05",
+      "ec_PrincipalDiagnosis": "M16.11",
+      "ec_BillProvNPI": "1939042955",
+      "ec_PriorAuthorization": null,
+      "ec_PlaceOfService": "11",
+      "ec_ClaimFrequency": "1",
+      "ec_DelayReasonCode": null,
+      "ec_SubscriberID": "MBR629903",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "99215",
+          "cd_Amount": 679.47,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "11",
+          "cd_ServiceDateFrom": "2025-08-05",
+          "cd_DiagPointer1": "1",
+          "cd_PriorAuthNo": null
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2025-10003",
+      "pc_ClaimStatus": "4",
+      "pc_ClaimAmount": 2226.95,
+      "pc_ClaimPaid": 0.0,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2025-11-13",
+      "pc_StatementBegin": "2025-11-05",
+      "pc_StatementEnd": "2025-11-05",
+      "pc_PatientLast": "Patient3",
+      "pc_PatientFirst": "Test",
+      "pc_PriorAuthNum": null,
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "72148",
+          "pcl_ChargedAmount": 2226.95,
+          "pcl_PaidAmount": 0.0,
+          "pcl_AllowedAmount": null,
+          "pcl_ProcedureModifier1": null,
+          "pcl_RemarkCodes": null,
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "18",
+              "pcla_AdjustmentAmount": 2226.95
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2025-10003",
+      "ec_Amount": 2226.95,
+      "ec_PayerName": "Cigna",
+      "ec_PayerID": "CIGNA",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2025-11-05",
+      "ec_ServiceDateTo": "2025-11-05",
+      "ec_PrincipalDiagnosis": "J06.9",
+      "ec_BillProvNPI": "2801823908",
+      "ec_PriorAuthorization": "AUTH-202511-9928",
+      "ec_PlaceOfService": "22",
+      "ec_ClaimFrequency": "1",
+      "ec_DelayReasonCode": null,
+      "ec_SubscriberID": "MBR571029",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "72148",
+          "cd_Amount": 2226.95,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "22",
+          "cd_ServiceDateFrom": "2025-11-05",
+          "cd_DiagPointer1": "1",
+          "cd_PriorAuthNo": "AUTH-202511-9928"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2025-10004",
+      "pc_ClaimStatus": "4",
+      "pc_ClaimAmount": 29732.81,
+      "pc_ClaimPaid": 0.0,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2026-07-27",
+      "pc_StatementBegin": "2025-10-29",
+      "pc_StatementEnd": "2025-10-29",
+      "pc_PatientLast": "Patient4",
+      "pc_PatientFirst": "Test",
+      "pc_PriorAuthNum": null,
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "27447",
+          "pcl_ChargedAmount": 29732.81,
+          "pcl_PaidAmount": 0.0,
+          "pcl_AllowedAmount": null,
+          "pcl_ProcedureModifier1": null,
+          "pcl_RemarkCodes": "MA130",
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "29",
+              "pcla_AdjustmentAmount": 29732.81
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2025-10004",
+      "ec_Amount": 29732.81,
+      "ec_PayerName": "Humana",
+      "ec_PayerID": "HUMANA",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2025-10-29",
+      "ec_ServiceDateTo": "2025-10-29",
+      "ec_PrincipalDiagnosis": "J20.9",
+      "ec_BillProvNPI": "7110082321",
+      "ec_PriorAuthorization": "AUTH-202510-1106",
+      "ec_PlaceOfService": "21",
+      "ec_ClaimFrequency": "1",
+      "ec_DelayReasonCode": null,
+      "ec_SubscriberID": "MBR391369",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "27447",
+          "cd_Amount": 29732.81,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "21",
+          "cd_ServiceDateFrom": "2025-10-29",
+          "cd_DiagPointer1": "1",
+          "cd_PriorAuthNo": "AUTH-202510-1106"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2025-10005",
+      "pc_ClaimStatus": "4",
+      "pc_ClaimAmount": 32743.28,
+      "pc_ClaimPaid": 0.0,
+      "pc_InsuranceType": "Medicare",
+      "pc_ReceivedDate": "2025-04-10",
+      "pc_StatementBegin": "2025-03-21",
+      "pc_StatementEnd": "2025-03-21",
+      "pc_PatientLast": "Patient5",
+      "pc_PatientFirst": "Test",
+      "pc_PriorAuthNum": null,
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "27130",
+          "pcl_ChargedAmount": 32743.28,
+          "pcl_PaidAmount": 0.0,
+          "pcl_AllowedAmount": null,
+          "pcl_ProcedureModifier1": null,
+          "pcl_RemarkCodes": "N386",
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "50",
+              "pcla_AdjustmentAmount": 32743.28
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2025-10005",
+      "ec_Amount": 32743.28,
+      "ec_PayerName": "Medicare Part B",
+      "ec_PayerID": "MEDICARE",
+      "ec_InsuranceType": "Medicare",
+      "ec_ServiceDateFrom": "2025-03-21",
+      "ec_ServiceDateTo": "2025-03-21",
+      "ec_PrincipalDiagnosis": "K92.1",
+      "ec_BillProvNPI": "1438989805",
+      "ec_PriorAuthorization": "AUTH-202503-6514",
+      "ec_PlaceOfService": "21",
+      "ec_ClaimFrequency": "1",
+      "ec_DelayReasonCode": null,
+      "ec_SubscriberID": "MBR498382",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "27130",
+          "cd_Amount": 32743.28,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "21",
+          "cd_ServiceDateFrom": "2025-03-21",
+          "cd_DiagPointer1": "1",
+          "cd_PriorAuthNo": "AUTH-202503-6514"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2025-10006",
+      "pc_ClaimStatus": "4",
+      "pc_ClaimAmount": 4491.9,
+      "pc_ClaimPaid": 0.0,
+      "pc_InsuranceType": "Medicaid",
+      "pc_ReceivedDate": "2025-03-20",
+      "pc_StatementBegin": "2025-02-19",
+      "pc_StatementEnd": "2025-02-19",
+      "pc_PatientLast": "Patient6",
+      "pc_PatientFirst": "Test",
+      "pc_PriorAuthNum": null,
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "43239",
+          "pcl_ChargedAmount": 4491.9,
+          "pcl_PaidAmount": 0.0,
+          "pcl_AllowedAmount": null,
+          "pcl_ProcedureModifier1": null,
+          "pcl_RemarkCodes": null,
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "97",
+              "pcla_AdjustmentAmount": 4491.9
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2025-10006",
+      "ec_Amount": 4491.9,
+      "ec_PayerName": "Medicaid",
+      "ec_PayerID": "MEDICAID-TX",
+      "ec_InsuranceType": "Medicaid",
+      "ec_ServiceDateFrom": "2025-02-19",
+      "ec_ServiceDateTo": "2025-02-19",
+      "ec_PrincipalDiagnosis": "I51.9",
+      "ec_BillProvNPI": "7887950851",
+      "ec_PriorAuthorization": null,
+      "ec_PlaceOfService": "24",
+      "ec_ClaimFrequency": "1",
+      "ec_DelayReasonCode": null,
+      "ec_SubscriberID": "MBR946335",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "43239",
+          "cd_Amount": 4491.9,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "24",
+          "cd_ServiceDateFrom": "2025-02-19",
+          "cd_DiagPointer1": "1",
+          "cd_PriorAuthNo": null
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2025-10007",
+      "pc_ClaimStatus": "4",
+      "pc_ClaimAmount": 3769.16,
+      "pc_ClaimPaid": 0.0,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2025-03-17",
+      "pc_StatementBegin": "2025-01-23",
+      "pc_StatementEnd": "2025-01-23",
+      "pc_PatientLast": "Patient7",
+      "pc_PatientFirst": "Test",
+      "pc_PriorAuthNum": null,
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "93306",
+          "pcl_ChargedAmount": 3769.16,
+          "pcl_PaidAmount": 0.0,
+          "pcl_AllowedAmount": null,
+          "pcl_ProcedureModifier1": null,
+          "pcl_RemarkCodes": "N1",
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "197",
+              "pcla_AdjustmentAmount": 3769.16
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2025-10007",
+      "ec_Amount": 3769.16,
+      "ec_PayerName": "Blue Cross Blue Shield",
+      "ec_PayerID": "BCBS-TX",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2025-01-23",
+      "ec_ServiceDateTo": "2025-01-23",
+      "ec_PrincipalDiagnosis": "M51.16",
+      "ec_BillProvNPI": "2625792787",
+      "ec_PriorAuthorization": "AUTH-202501-3045",
+      "ec_PlaceOfService": "22",
+      "ec_ClaimFrequency": "1",
+      "ec_DelayReasonCode": null,
+      "ec_SubscriberID": "MBR678856",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "93306",
+          "cd_Amount": 3769.16,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "22",
+          "cd_ServiceDateFrom": "2025-01-23",
+          "cd_DiagPointer1": "1",
+          "cd_PriorAuthNo": "AUTH-202501-3045"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2025-10008",
+      "pc_ClaimStatus": "4",
+      "pc_ClaimAmount": 5641.5,
+      "pc_ClaimPaid": 0.0,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2025-07-30",
+      "pc_StatementBegin": "2025-05-31",
+      "pc_StatementEnd": "2025-05-31",
+      "pc_PatientLast": "Patient8",
+      "pc_PatientFirst": "Test",
+      "pc_PriorAuthNum": null,
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "45378",
+          "pcl_ChargedAmount": 5641.5,
+          "pcl_PaidAmount": 0.0,
+          "pcl_AllowedAmount": null,
+          "pcl_ProcedureModifier1": null,
+          "pcl_RemarkCodes": null,
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "252",
+              "pcla_AdjustmentAmount": 5641.5
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2025-10008",
+      "ec_Amount": 5641.5,
+      "ec_PayerName": "Aetna",
+      "ec_PayerID": "AETNA",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2025-05-31",
+      "ec_ServiceDateTo": "2025-05-31",
+      "ec_PrincipalDiagnosis": "Z12.11",
+      "ec_BillProvNPI": "3479708607",
+      "ec_PriorAuthorization": "AUTH-202505-6925",
+      "ec_PlaceOfService": "24",
+      "ec_ClaimFrequency": "1",
+      "ec_DelayReasonCode": null,
+      "ec_SubscriberID": "MBR838797",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "45378",
+          "cd_Amount": 5641.5,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "24",
+          "cd_ServiceDateFrom": "2025-05-31",
+          "cd_DiagPointer1": "1",
+          "cd_PriorAuthNo": "AUTH-202505-6925"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2025-10009",
+      "pc_ClaimStatus": "1",
+      "pc_ClaimAmount": 43354.61,
+      "pc_ClaimPaid": 32515.96,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2025-02-14",
+      "pc_StatementBegin": "2025-02-05",
+      "pc_StatementEnd": "2025-02-05",
+      "pc_PatientLast": "Patient9",
+      "pc_PatientFirst": "Test",
+      "pc_PriorAuthNum": "AUTH-202502-5741",
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "22612",
+          "pcl_ChargedAmount": 43354.61,
+          "pcl_PaidAmount": 32515.96,
+          "pcl_AllowedAmount": 32515.96,
+          "pcl_ProcedureModifier1": null,
+          "pcl_RemarkCodes": null,
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "45",
+              "pcla_AdjustmentAmount": 10838.650000000001
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2025-10009",
+      "ec_Amount": 43354.61,
+      "ec_PayerName": "United Healthcare",
+      "ec_PayerID": "UHC",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2025-02-05",
+      "ec_ServiceDateTo": "2025-02-05",
+      "ec_PrincipalDiagnosis": "F41.9",
+      "ec_BillProvNPI": "5231494220",
+      "ec_PriorAuthorization": "AUTH-202502-5741",
+      "ec_PlaceOfService": "21",
+      "ec_ClaimFrequency": "1",
+      "ec_DelayReasonCode": null,
+      "ec_SubscriberID": "MBR996865",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "22612",
+          "cd_Amount": 43354.61,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "21",
+          "cd_ServiceDateFrom": "2025-02-05",
+          "cd_DiagPointer1": "1",
+          "cd_PriorAuthNo": "AUTH-202502-5741"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2025-10010",
+      "pc_ClaimStatus": "4",
+      "pc_ClaimAmount": 341.61,
+      "pc_ClaimPaid": 0.0,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2025-05-13",
+      "pc_StatementBegin": "2025-04-30",
+      "pc_StatementEnd": "2025-04-30",
+      "pc_PatientLast": "Patient10",
+      "pc_PatientFirst": "Test",
+      "pc_PriorAuthNum": null,
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "99213",
+          "pcl_ChargedAmount": 341.61,
+          "pcl_PaidAmount": 0.0,
+          "pcl_AllowedAmount": null,
+          "pcl_ProcedureModifier1": null,
+          "pcl_RemarkCodes": null,
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "4",
+              "pcla_AdjustmentAmount": 341.61
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2025-10010",
+      "ec_Amount": 341.61,
+      "ec_PayerName": "Cigna",
+      "ec_PayerID": "CIGNA",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2025-04-30",
+      "ec_ServiceDateTo": "2025-04-30",
+      "ec_PrincipalDiagnosis": "M54.5",
+      "ec_BillProvNPI": "8877444318",
+      "ec_PriorAuthorization": null,
+      "ec_PlaceOfService": "11",
+      "ec_ClaimFrequency": "1",
+      "ec_DelayReasonCode": null,
+      "ec_SubscriberID": "MBR270555",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "99213",
+          "cd_Amount": 341.61,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "11",
+          "cd_ServiceDateFrom": "2025-04-30",
+          "cd_DiagPointer1": "1",
+          "cd_PriorAuthNo": null
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2025-10011",
+      "pc_ClaimStatus": "4",
+      "pc_ClaimAmount": 518.05,
+      "pc_ClaimPaid": 0.0,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2025-08-07",
+      "pc_StatementBegin": "2025-07-09",
+      "pc_StatementEnd": "2025-07-09",
+      "pc_PatientLast": "Patient11",
+      "pc_PatientFirst": "Test",
+      "pc_PriorAuthNum": null,
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "99214",
+          "pcl_ChargedAmount": 518.05,
+          "pcl_PaidAmount": 0.0,
+          "pcl_AllowedAmount": null,
+          "pcl_ProcedureModifier1": null,
+          "pcl_RemarkCodes": "N20",
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "16",
+              "pcla_AdjustmentAmount": 518.05
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2025-10011",
+      "ec_Amount": 518.05,
+      "ec_PayerName": "Humana",
+      "ec_PayerID": "HUMANA",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2025-07-09",
+      "ec_ServiceDateTo": "2025-07-09",
+      "ec_PrincipalDiagnosis": "M17.11",
+      "ec_BillProvNPI": "3783290795",
+      "ec_PriorAuthorization": null,
+      "ec_PlaceOfService": "11",
+      "ec_ClaimFrequency": "1",
+      "ec_DelayReasonCode": null,
+      "ec_SubscriberID": "MBR738720",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "99214",
+          "cd_Amount": 518.05,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "11",
+          "cd_ServiceDateFrom": "2025-07-09",
+          "cd_DiagPointer1": "1",
+          "cd_PriorAuthNo": null
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2025-10012",
+      "pc_ClaimStatus": "4",
+      "pc_ClaimAmount": 755.12,
+      "pc_ClaimPaid": 0.0,
+      "pc_InsuranceType": "Medicare",
+      "pc_ReceivedDate": "2025-12-09",
+      "pc_StatementBegin": "2025-11-22",
+      "pc_StatementEnd": "2025-11-22",
+      "pc_PatientLast": "Patient12",
+      "pc_PatientFirst": "Test",
+      "pc_PriorAuthNum": null,
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "99215",
+          "pcl_ChargedAmount": 755.12,
+          "pcl_PaidAmount": 0.0,
+          "pcl_AllowedAmount": null,
+          "pcl_ProcedureModifier1": null,
+          "pcl_RemarkCodes": "N245",
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "16",
+              "pcla_AdjustmentAmount": 755.12
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2025-10012",
+      "ec_Amount": 755.12,
+      "ec_PayerName": "Medicare Part B",
+      "ec_PayerID": "MEDICARE",
+      "ec_InsuranceType": "Medicare",
+      "ec_ServiceDateFrom": "2025-11-22",
+      "ec_ServiceDateTo": "2025-11-22",
+      "ec_PrincipalDiagnosis": "M16.11",
+      "ec_BillProvNPI": "2051454923",
+      "ec_PriorAuthorization": null,
+      "ec_PlaceOfService": "11",
+      "ec_ClaimFrequency": "1",
+      "ec_DelayReasonCode": null,
+      "ec_SubscriberID": "MBR584714",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "99215",
+          "cd_Amount": 755.12,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "11",
+          "cd_ServiceDateFrom": "2025-11-22",
+          "cd_DiagPointer1": "1",
+          "cd_PriorAuthNo": null
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2025-10013",
+      "pc_ClaimStatus": "4",
+      "pc_ClaimAmount": 2415.39,
+      "pc_ClaimPaid": 0.0,
+      "pc_InsuranceType": "Medicaid",
+      "pc_ReceivedDate": "2025-08-07",
+      "pc_StatementBegin": "2025-07-14",
+      "pc_StatementEnd": "2025-07-14",
+      "pc_PatientLast": "Patient13",
+      "pc_PatientFirst": "Test",
+      "pc_PriorAuthNum": null,
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "72148",
+          "pcl_ChargedAmount": 2415.39,
+          "pcl_PaidAmount": 0.0,
+          "pcl_AllowedAmount": null,
+          "pcl_ProcedureModifier1": null,
+          "pcl_RemarkCodes": null,
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "18",
+              "pcla_AdjustmentAmount": 2415.39
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2025-10013",
+      "ec_Amount": 2415.39,
+      "ec_PayerName": "Medicaid",
+      "ec_PayerID": "MEDICAID-TX",
+      "ec_InsuranceType": "Medicaid",
+      "ec_ServiceDateFrom": "2025-07-14",
+      "ec_ServiceDateTo": "2025-07-14",
+      "ec_PrincipalDiagnosis": "J06.9",
+      "ec_BillProvNPI": "8235363119",
+      "ec_PriorAuthorization": "AUTH-202507-4598",
+      "ec_PlaceOfService": "22",
+      "ec_ClaimFrequency": "1",
+      "ec_DelayReasonCode": null,
+      "ec_SubscriberID": "MBR983794",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "72148",
+          "cd_Amount": 2415.39,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "22",
+          "cd_ServiceDateFrom": "2025-07-14",
+          "cd_DiagPointer1": "1",
+          "cd_PriorAuthNo": "AUTH-202507-4598"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2025-10014",
+      "pc_ClaimStatus": "4",
+      "pc_ClaimAmount": 29802.09,
+      "pc_ClaimPaid": 0.0,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2025-10-14",
+      "pc_StatementBegin": "2025-01-29",
+      "pc_StatementEnd": "2025-01-29",
+      "pc_PatientLast": "Patient14",
+      "pc_PatientFirst": "Test",
+      "pc_PriorAuthNum": null,
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "27447",
+          "pcl_ChargedAmount": 29802.09,
+          "pcl_PaidAmount": 0.0,
+          "pcl_AllowedAmount": null,
+          "pcl_ProcedureModifier1": null,
+          "pcl_RemarkCodes": "MA130",
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "29",
+              "pcla_AdjustmentAmount": 29802.09
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2025-10014",
+      "ec_Amount": 29802.09,
+      "ec_PayerName": "Blue Cross Blue Shield",
+      "ec_PayerID": "BCBS-TX",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2025-01-29",
+      "ec_ServiceDateTo": "2025-01-29",
+      "ec_PrincipalDiagnosis": "J20.9",
+      "ec_BillProvNPI": "7017956955",
+      "ec_PriorAuthorization": "AUTH-202501-6168",
+      "ec_PlaceOfService": "21",
+      "ec_ClaimFrequency": "1",
+      "ec_DelayReasonCode": null,
+      "ec_SubscriberID": "MBR169403",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "27447",
+          "cd_Amount": 29802.09,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "21",
+          "cd_ServiceDateFrom": "2025-01-29",
+          "cd_DiagPointer1": "1",
+          "cd_PriorAuthNo": "AUTH-202501-6168"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2025-10015",
+      "pc_ClaimStatus": "4",
+      "pc_ClaimAmount": 32258.21,
+      "pc_ClaimPaid": 0.0,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2025-06-01",
+      "pc_StatementBegin": "2025-04-19",
+      "pc_StatementEnd": "2025-04-19",
+      "pc_PatientLast": "Patient15",
+      "pc_PatientFirst": "Test",
+      "pc_PriorAuthNum": null,
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "27130",
+          "pcl_ChargedAmount": 32258.21,
+          "pcl_PaidAmount": 0.0,
+          "pcl_AllowedAmount": null,
+          "pcl_ProcedureModifier1": null,
+          "pcl_RemarkCodes": "N386",
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "50",
+              "pcla_AdjustmentAmount": 32258.21
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2025-10015",
+      "ec_Amount": 32258.21,
+      "ec_PayerName": "Aetna",
+      "ec_PayerID": "AETNA",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2025-04-19",
+      "ec_ServiceDateTo": "2025-04-19",
+      "ec_PrincipalDiagnosis": "K92.1",
+      "ec_BillProvNPI": "7439149233",
+      "ec_PriorAuthorization": "AUTH-202504-6155",
+      "ec_PlaceOfService": "21",
+      "ec_ClaimFrequency": "1",
+      "ec_DelayReasonCode": null,
+      "ec_SubscriberID": "MBR774079",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "27130",
+          "cd_Amount": 32258.21,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "21",
+          "cd_ServiceDateFrom": "2025-04-19",
+          "cd_DiagPointer1": "1",
+          "cd_PriorAuthNo": "AUTH-202504-6155"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2025-10016",
+      "pc_ClaimStatus": "4",
+      "pc_ClaimAmount": 4002.5,
+      "pc_ClaimPaid": 0.0,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2025-09-08",
+      "pc_StatementBegin": "2025-08-23",
+      "pc_StatementEnd": "2025-08-23",
+      "pc_PatientLast": "Patient16",
+      "pc_PatientFirst": "Test",
+      "pc_PriorAuthNum": null,
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "43239",
+          "pcl_ChargedAmount": 4002.5,
+          "pcl_PaidAmount": 0.0,
+          "pcl_AllowedAmount": null,
+          "pcl_ProcedureModifier1": null,
+          "pcl_RemarkCodes": null,
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "97",
+              "pcla_AdjustmentAmount": 4002.5
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2025-10016",
+      "ec_Amount": 4002.5,
+      "ec_PayerName": "United Healthcare",
+      "ec_PayerID": "UHC",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2025-08-23",
+      "ec_ServiceDateTo": "2025-08-23",
+      "ec_PrincipalDiagnosis": "I51.9",
+      "ec_BillProvNPI": "7805745017",
+      "ec_PriorAuthorization": null,
+      "ec_PlaceOfService": "24",
+      "ec_ClaimFrequency": "1",
+      "ec_DelayReasonCode": null,
+      "ec_SubscriberID": "MBR711878",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "43239",
+          "cd_Amount": 4002.5,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "24",
+          "cd_ServiceDateFrom": "2025-08-23",
+          "cd_DiagPointer1": "1",
+          "cd_PriorAuthNo": null
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2025-10017",
+      "pc_ClaimStatus": "4",
+      "pc_ClaimAmount": 3586.68,
+      "pc_ClaimPaid": 0.0,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2025-08-23",
+      "pc_StatementBegin": "2025-07-24",
+      "pc_StatementEnd": "2025-07-24",
+      "pc_PatientLast": "Patient17",
+      "pc_PatientFirst": "Test",
+      "pc_PriorAuthNum": null,
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "93306",
+          "pcl_ChargedAmount": 3586.68,
+          "pcl_PaidAmount": 0.0,
+          "pcl_AllowedAmount": null,
+          "pcl_ProcedureModifier1": null,
+          "pcl_RemarkCodes": "N1",
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "197",
+              "pcla_AdjustmentAmount": 3586.68
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2025-10017",
+      "ec_Amount": 3586.68,
+      "ec_PayerName": "Cigna",
+      "ec_PayerID": "CIGNA",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2025-07-24",
+      "ec_ServiceDateTo": "2025-07-24",
+      "ec_PrincipalDiagnosis": "M51.16",
+      "ec_BillProvNPI": "1470939445",
+      "ec_PriorAuthorization": "AUTH-202507-3266",
+      "ec_PlaceOfService": "22",
+      "ec_ClaimFrequency": "1",
+      "ec_DelayReasonCode": null,
+      "ec_SubscriberID": "MBR757924",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "93306",
+          "cd_Amount": 3586.68,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "22",
+          "cd_ServiceDateFrom": "2025-07-24",
+          "cd_DiagPointer1": "1",
+          "cd_PriorAuthNo": "AUTH-202507-3266"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2025-10018",
+      "pc_ClaimStatus": "4",
+      "pc_ClaimAmount": 5698.53,
+      "pc_ClaimPaid": 0.0,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2025-05-19",
+      "pc_StatementBegin": "2025-03-23",
+      "pc_StatementEnd": "2025-03-23",
+      "pc_PatientLast": "Patient18",
+      "pc_PatientFirst": "Test",
+      "pc_PriorAuthNum": null,
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "45378",
+          "pcl_ChargedAmount": 5698.53,
+          "pcl_PaidAmount": 0.0,
+          "pcl_AllowedAmount": null,
+          "pcl_ProcedureModifier1": null,
+          "pcl_RemarkCodes": null,
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "252",
+              "pcla_AdjustmentAmount": 5698.53
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2025-10018",
+      "ec_Amount": 5698.53,
+      "ec_PayerName": "Humana",
+      "ec_PayerID": "HUMANA",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2025-03-23",
+      "ec_ServiceDateTo": "2025-03-23",
+      "ec_PrincipalDiagnosis": "Z12.11",
+      "ec_BillProvNPI": "6947530309",
+      "ec_PriorAuthorization": "AUTH-202503-2040",
+      "ec_PlaceOfService": "24",
+      "ec_ClaimFrequency": "1",
+      "ec_DelayReasonCode": null,
+      "ec_SubscriberID": "MBR724834",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "45378",
+          "cd_Amount": 5698.53,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "24",
+          "cd_ServiceDateFrom": "2025-03-23",
+          "cd_DiagPointer1": "1",
+          "cd_PriorAuthNo": "AUTH-202503-2040"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2025-10019",
+      "pc_ClaimStatus": "1",
+      "pc_ClaimAmount": 39911.88,
+      "pc_ClaimPaid": 29933.91,
+      "pc_InsuranceType": "Medicare",
+      "pc_ReceivedDate": "2025-10-07",
+      "pc_StatementBegin": "2025-08-28",
+      "pc_StatementEnd": "2025-08-28",
+      "pc_PatientLast": "Patient19",
+      "pc_PatientFirst": "Test",
+      "pc_PriorAuthNum": "AUTH-202508-1188",
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "22612",
+          "pcl_ChargedAmount": 39911.88,
+          "pcl_PaidAmount": 29933.91,
+          "pcl_AllowedAmount": 29933.91,
+          "pcl_ProcedureModifier1": null,
+          "pcl_RemarkCodes": null,
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "45",
+              "pcla_AdjustmentAmount": 9977.969999999998
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2025-10019",
+      "ec_Amount": 39911.88,
+      "ec_PayerName": "Medicare Part B",
+      "ec_PayerID": "MEDICARE",
+      "ec_InsuranceType": "Medicare",
+      "ec_ServiceDateFrom": "2025-08-28",
+      "ec_ServiceDateTo": "2025-08-28",
+      "ec_PrincipalDiagnosis": "F41.9",
+      "ec_BillProvNPI": "8519962896",
+      "ec_PriorAuthorization": "AUTH-202508-1188",
+      "ec_PlaceOfService": "21",
+      "ec_ClaimFrequency": "1",
+      "ec_DelayReasonCode": null,
+      "ec_SubscriberID": "MBR905934",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "22612",
+          "cd_Amount": 39911.88,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "21",
+          "cd_ServiceDateFrom": "2025-08-28",
+          "cd_DiagPointer1": "1",
+          "cd_PriorAuthNo": "AUTH-202508-1188"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2025-10020",
+      "pc_ClaimStatus": "4",
+      "pc_ClaimAmount": 322.81,
+      "pc_ClaimPaid": 0.0,
+      "pc_InsuranceType": "Medicaid",
+      "pc_ReceivedDate": "2025-12-23",
+      "pc_StatementBegin": "2025-11-25",
+      "pc_StatementEnd": "2025-11-25",
+      "pc_PatientLast": "Patient20",
+      "pc_PatientFirst": "Test",
+      "pc_PriorAuthNum": null,
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "99213",
+          "pcl_ChargedAmount": 322.81,
+          "pcl_PaidAmount": 0.0,
+          "pcl_AllowedAmount": null,
+          "pcl_ProcedureModifier1": null,
+          "pcl_RemarkCodes": null,
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "4",
+              "pcla_AdjustmentAmount": 322.81
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2025-10020",
+      "ec_Amount": 322.81,
+      "ec_PayerName": "Medicaid",
+      "ec_PayerID": "MEDICAID-TX",
+      "ec_InsuranceType": "Medicaid",
+      "ec_ServiceDateFrom": "2025-11-25",
+      "ec_ServiceDateTo": "2025-11-25",
+      "ec_PrincipalDiagnosis": "M54.5",
+      "ec_BillProvNPI": "2867302554",
+      "ec_PriorAuthorization": null,
+      "ec_PlaceOfService": "11",
+      "ec_ClaimFrequency": "1",
+      "ec_DelayReasonCode": null,
+      "ec_SubscriberID": "MBR575763",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "99213",
+          "cd_Amount": 322.81,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "11",
+          "cd_ServiceDateFrom": "2025-11-25",
+          "cd_DiagPointer1": "1",
+          "cd_PriorAuthNo": null
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-2025-10021",
+      "pc_ClaimStatus": "4",
+      "pc_ClaimAmount": 591.34,
+      "pc_ClaimPaid": 0.0,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2025-02-24",
+      "pc_StatementBegin": "2025-01-02",
+      "pc_StatementEnd": "2025-01-02",
+      "pc_PatientLast": "Patient21",
+      "pc_PatientFirst": "Test",
+      "pc_PriorAuthNum": null,
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "99214",
+          "pcl_ChargedAmount": 591.34,
+          "pcl_PaidAmount": 0.0,
+          "pcl_AllowedAmount": null,
+          "pcl_ProcedureModifier1": null,
+          "pcl_RemarkCodes": "N20",
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "16",
+              "pcla_AdjustmentAmount": 591.34
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-2025-10021",
+      "ec_Amount": 591.34,
+      "ec_PayerName": "Blue Cross Blue Shield",
+      "ec_PayerID": "BCBS-TX",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2025-01-02",
+      "ec_ServiceDateTo": "2025-01-02",
+      "ec_PrincipalDiagnosis": "M17.11",
+      "ec_BillProvNPI": "4919706735",
+      "ec_PriorAuthorization": null,
+      "ec_PlaceOfService": "11",
+      "ec_ClaimFrequency": "1",
+      "ec_DelayReasonCode": null,
+      "ec_SubscriberID": "MBR755674",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "99214",
+          "cd_Amount": 591.34,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "11",
+          "cd_ServiceDateFrom": "2025-01-02",
+          "cd_DiagPointer1": "1",
+          "cd_PriorAuthNo": null
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-PAID-5000",
+      "pc_ClaimStatus": "1",
+      "pc_ClaimAmount": 343.28,
+      "pc_ClaimPaid": 236.87,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2025-04-23",
+      "pc_StatementBegin": "2025-04-02",
+      "pc_StatementEnd": "2025-04-02",
+      "pc_PatientLast": "PaidPt0",
+      "pc_PatientFirst": "Test",
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "99213",
+          "pcl_ChargedAmount": 343.28,
+          "pcl_PaidAmount": 236.87,
+          "pcl_AllowedAmount": 236.87,
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "45",
+              "pcla_AdjustmentAmount": 106.40999999999997
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-PAID-5000",
+      "ec_Amount": 343.28,
+      "ec_PayerName": "Blue Cross Blue Shield",
+      "ec_PayerID": "BCBS-TX",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2025-04-02",
+      "ec_ServiceDateTo": "2025-04-02",
+      "ec_PrincipalDiagnosis": "M54.5",
+      "ec_BillProvNPI": "2067004398",
+      "ec_ClaimFrequency": "1",
+      "ec_PlaceOfService": "11",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "99213",
+          "cd_Amount": 343.28,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "11",
+          "cd_ServiceDateFrom": "2025-04-02",
+          "cd_DiagPointer1": "1"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-PAID-5001",
+      "pc_ClaimStatus": "1",
+      "pc_ClaimAmount": 578.59,
+      "pc_ClaimPaid": 405.15,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2025-08-25",
+      "pc_StatementBegin": "2025-07-16",
+      "pc_StatementEnd": "2025-07-16",
+      "pc_PatientLast": "PaidPt1",
+      "pc_PatientFirst": "Test",
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "99214",
+          "pcl_ChargedAmount": 578.59,
+          "pcl_PaidAmount": 405.15,
+          "pcl_AllowedAmount": 405.15,
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "45",
+              "pcla_AdjustmentAmount": 173.44000000000005
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-PAID-5001",
+      "ec_Amount": 578.59,
+      "ec_PayerName": "Aetna",
+      "ec_PayerID": "AETNA",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2025-07-16",
+      "ec_ServiceDateTo": "2025-07-16",
+      "ec_PrincipalDiagnosis": "M17.11",
+      "ec_BillProvNPI": "3313394522",
+      "ec_ClaimFrequency": "1",
+      "ec_PlaceOfService": "11",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "99214",
+          "cd_Amount": 578.59,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "11",
+          "cd_ServiceDateFrom": "2025-07-16",
+          "cd_DiagPointer1": "1"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-PAID-5002",
+      "pc_ClaimStatus": "1",
+      "pc_ClaimAmount": 2392.89,
+      "pc_ClaimPaid": 1789.53,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2025-09-17",
+      "pc_StatementBegin": "2025-08-04",
+      "pc_StatementEnd": "2025-08-04",
+      "pc_PatientLast": "PaidPt2",
+      "pc_PatientFirst": "Test",
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "72148",
+          "pcl_ChargedAmount": 2392.89,
+          "pcl_PaidAmount": 1789.53,
+          "pcl_AllowedAmount": 1789.53,
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "45",
+              "pcla_AdjustmentAmount": 603.3599999999999
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-PAID-5002",
+      "ec_Amount": 2392.89,
+      "ec_PayerName": "United Healthcare",
+      "ec_PayerID": "UHC",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2025-08-04",
+      "ec_ServiceDateTo": "2025-08-04",
+      "ec_PrincipalDiagnosis": "J06.9",
+      "ec_BillProvNPI": "3930751749",
+      "ec_ClaimFrequency": "1",
+      "ec_PlaceOfService": "22",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "72148",
+          "cd_Amount": 2392.89,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "22",
+          "cd_ServiceDateFrom": "2025-08-04",
+          "cd_DiagPointer1": "1"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-PAID-5003",
+      "pc_ClaimStatus": "1",
+      "pc_ClaimAmount": 26052.75,
+      "pc_ClaimPaid": 20376.21,
+      "pc_InsuranceType": "Medicare",
+      "pc_ReceivedDate": "2025-11-15",
+      "pc_StatementBegin": "2025-10-18",
+      "pc_StatementEnd": "2025-10-18",
+      "pc_PatientLast": "PaidPt3",
+      "pc_PatientFirst": "Test",
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "27447",
+          "pcl_ChargedAmount": 26052.75,
+          "pcl_PaidAmount": 20376.21,
+          "pcl_AllowedAmount": 20376.21,
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "45",
+              "pcla_AdjustmentAmount": 5676.540000000001
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-PAID-5003",
+      "ec_Amount": 26052.75,
+      "ec_PayerName": "Medicare Part B",
+      "ec_PayerID": "MEDICARE",
+      "ec_InsuranceType": "Medicare",
+      "ec_ServiceDateFrom": "2025-10-18",
+      "ec_ServiceDateTo": "2025-10-18",
+      "ec_PrincipalDiagnosis": "J20.9",
+      "ec_BillProvNPI": "5672074960",
+      "ec_ClaimFrequency": "1",
+      "ec_PlaceOfService": "21",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "27447",
+          "cd_Amount": 26052.75,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "21",
+          "cd_ServiceDateFrom": "2025-10-18",
+          "cd_DiagPointer1": "1"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-PAID-5004",
+      "pc_ClaimStatus": "1",
+      "pc_ClaimAmount": 3660.45,
+      "pc_ClaimPaid": 2410.52,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2025-10-20",
+      "pc_StatementBegin": "2025-10-13",
+      "pc_StatementEnd": "2025-10-13",
+      "pc_PatientLast": "PaidPt4",
+      "pc_PatientFirst": "Test",
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "93306",
+          "pcl_ChargedAmount": 3660.45,
+          "pcl_PaidAmount": 2410.52,
+          "pcl_AllowedAmount": 2410.52,
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "45",
+              "pcla_AdjustmentAmount": 1249.9299999999998
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-PAID-5004",
+      "ec_Amount": 3660.45,
+      "ec_PayerName": "Blue Cross Blue Shield",
+      "ec_PayerID": "BCBS-TX",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2025-10-13",
+      "ec_ServiceDateTo": "2025-10-13",
+      "ec_PrincipalDiagnosis": "I51.9",
+      "ec_BillProvNPI": "2826245835",
+      "ec_ClaimFrequency": "1",
+      "ec_PlaceOfService": "22",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "93306",
+          "cd_Amount": 3660.45,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "22",
+          "cd_ServiceDateFrom": "2025-10-13",
+          "cd_DiagPointer1": "1"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-PAID-5005",
+      "pc_ClaimStatus": "1",
+      "pc_ClaimAmount": 340.38,
+      "pc_ClaimPaid": 284.77,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2025-03-19",
+      "pc_StatementBegin": "2025-02-11",
+      "pc_StatementEnd": "2025-02-11",
+      "pc_PatientLast": "PaidPt5",
+      "pc_PatientFirst": "Test",
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "99213",
+          "pcl_ChargedAmount": 340.38,
+          "pcl_PaidAmount": 284.77,
+          "pcl_AllowedAmount": 284.77,
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "45",
+              "pcla_AdjustmentAmount": 55.610000000000014
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-PAID-5005",
+      "ec_Amount": 340.38,
+      "ec_PayerName": "Aetna",
+      "ec_PayerID": "AETNA",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2025-02-11",
+      "ec_ServiceDateTo": "2025-02-11",
+      "ec_PrincipalDiagnosis": "M54.5",
+      "ec_BillProvNPI": "5515375577",
+      "ec_ClaimFrequency": "1",
+      "ec_PlaceOfService": "11",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "99213",
+          "cd_Amount": 340.38,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "11",
+          "cd_ServiceDateFrom": "2025-02-11",
+          "cd_DiagPointer1": "1"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-PAID-5006",
+      "pc_ClaimStatus": "1",
+      "pc_ClaimAmount": 509.21,
+      "pc_ClaimPaid": 427.98,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2025-04-28",
+      "pc_StatementBegin": "2025-03-24",
+      "pc_StatementEnd": "2025-03-24",
+      "pc_PatientLast": "PaidPt6",
+      "pc_PatientFirst": "Test",
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "99214",
+          "pcl_ChargedAmount": 509.21,
+          "pcl_PaidAmount": 427.98,
+          "pcl_AllowedAmount": 427.98,
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "45",
+              "pcla_AdjustmentAmount": 81.22999999999996
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-PAID-5006",
+      "ec_Amount": 509.21,
+      "ec_PayerName": "United Healthcare",
+      "ec_PayerID": "UHC",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2025-03-24",
+      "ec_ServiceDateTo": "2025-03-24",
+      "ec_PrincipalDiagnosis": "M17.11",
+      "ec_BillProvNPI": "5221472218",
+      "ec_ClaimFrequency": "1",
+      "ec_PlaceOfService": "11",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "99214",
+          "cd_Amount": 509.21,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "11",
+          "cd_ServiceDateFrom": "2025-03-24",
+          "cd_DiagPointer1": "1"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-PAID-5007",
+      "pc_ClaimStatus": "1",
+      "pc_ClaimAmount": 2395.32,
+      "pc_ClaimPaid": 1873.28,
+      "pc_InsuranceType": "Medicare",
+      "pc_ReceivedDate": "2025-02-02",
+      "pc_StatementBegin": "2025-01-19",
+      "pc_StatementEnd": "2025-01-19",
+      "pc_PatientLast": "PaidPt7",
+      "pc_PatientFirst": "Test",
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "72148",
+          "pcl_ChargedAmount": 2395.32,
+          "pcl_PaidAmount": 1873.28,
+          "pcl_AllowedAmount": 1873.28,
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "45",
+              "pcla_AdjustmentAmount": 522.0400000000002
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-PAID-5007",
+      "ec_Amount": 2395.32,
+      "ec_PayerName": "Medicare Part B",
+      "ec_PayerID": "MEDICARE",
+      "ec_InsuranceType": "Medicare",
+      "ec_ServiceDateFrom": "2025-01-19",
+      "ec_ServiceDateTo": "2025-01-19",
+      "ec_PrincipalDiagnosis": "J06.9",
+      "ec_BillProvNPI": "1100089274",
+      "ec_ClaimFrequency": "1",
+      "ec_PlaceOfService": "22",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "72148",
+          "cd_Amount": 2395.32,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "22",
+          "cd_ServiceDateFrom": "2025-01-19",
+          "cd_DiagPointer1": "1"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-PAID-5008",
+      "pc_ClaimStatus": "1",
+      "pc_ClaimAmount": 27852.87,
+      "pc_ClaimPaid": 22670.39,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2025-03-17",
+      "pc_StatementBegin": "2025-02-11",
+      "pc_StatementEnd": "2025-02-11",
+      "pc_PatientLast": "PaidPt8",
+      "pc_PatientFirst": "Test",
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "27447",
+          "pcl_ChargedAmount": 27852.87,
+          "pcl_PaidAmount": 22670.39,
+          "pcl_AllowedAmount": 22670.39,
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "45",
+              "pcla_AdjustmentAmount": 5182.48
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-PAID-5008",
+      "ec_Amount": 27852.87,
+      "ec_PayerName": "Blue Cross Blue Shield",
+      "ec_PayerID": "BCBS-TX",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2025-02-11",
+      "ec_ServiceDateTo": "2025-02-11",
+      "ec_PrincipalDiagnosis": "J20.9",
+      "ec_BillProvNPI": "3714482467",
+      "ec_ClaimFrequency": "1",
+      "ec_PlaceOfService": "21",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "27447",
+          "cd_Amount": 27852.87,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "21",
+          "cd_ServiceDateFrom": "2025-02-11",
+          "cd_DiagPointer1": "1"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-PAID-5009",
+      "pc_ClaimStatus": "1",
+      "pc_ClaimAmount": 3528.61,
+      "pc_ClaimPaid": 2729.3,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2025-08-12",
+      "pc_StatementBegin": "2025-07-15",
+      "pc_StatementEnd": "2025-07-15",
+      "pc_PatientLast": "PaidPt9",
+      "pc_PatientFirst": "Test",
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "93306",
+          "pcl_ChargedAmount": 3528.61,
+          "pcl_PaidAmount": 2729.3,
+          "pcl_AllowedAmount": 2729.3,
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "45",
+              "pcla_AdjustmentAmount": 799.31
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-PAID-5009",
+      "ec_Amount": 3528.61,
+      "ec_PayerName": "Aetna",
+      "ec_PayerID": "AETNA",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2025-07-15",
+      "ec_ServiceDateTo": "2025-07-15",
+      "ec_PrincipalDiagnosis": "I51.9",
+      "ec_BillProvNPI": "2740880382",
+      "ec_ClaimFrequency": "1",
+      "ec_PlaceOfService": "22",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "93306",
+          "cd_Amount": 3528.61,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "22",
+          "cd_ServiceDateFrom": "2025-07-15",
+          "cd_DiagPointer1": "1"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-PAID-5010",
+      "pc_ClaimStatus": "1",
+      "pc_ClaimAmount": 378.0,
+      "pc_ClaimPaid": 319.32,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2025-05-24",
+      "pc_StatementBegin": "2025-04-19",
+      "pc_StatementEnd": "2025-04-19",
+      "pc_PatientLast": "PaidPt10",
+      "pc_PatientFirst": "Test",
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "99213",
+          "pcl_ChargedAmount": 378.0,
+          "pcl_PaidAmount": 319.32,
+          "pcl_AllowedAmount": 319.32,
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "45",
+              "pcla_AdjustmentAmount": 58.68000000000001
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-PAID-5010",
+      "ec_Amount": 378.0,
+      "ec_PayerName": "United Healthcare",
+      "ec_PayerID": "UHC",
+      "ec_InsuranceType": "Commercial",
+      "ec_ServiceDateFrom": "2025-04-19",
+      "ec_ServiceDateTo": "2025-04-19",
+      "ec_PrincipalDiagnosis": "M54.5",
+      "ec_BillProvNPI": "4280474243",
+      "ec_ClaimFrequency": "1",
+      "ec_PlaceOfService": "11",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "99213",
+          "cd_Amount": 378.0,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "11",
+          "cd_ServiceDateFrom": "2025-04-19",
+          "cd_DiagPointer1": "1"
+        }
+      ]
+    }
+  },
+  {
+    "claim_835": {
+      "pc_ClaimID": "CLM-PAID-5011",
+      "pc_ClaimStatus": "1",
+      "pc_ClaimAmount": 533.92,
+      "pc_ClaimPaid": 421.26,
+      "pc_InsuranceType": "Medicare",
+      "pc_ReceivedDate": "2025-02-13",
+      "pc_StatementBegin": "2025-01-29",
+      "pc_StatementEnd": "2025-01-29",
+      "pc_PatientLast": "PaidPt11",
+      "pc_PatientFirst": "Test",
+      "service_lines": [
+        {
+          "pcl_ProcedureCode": "99214",
+          "pcl_ChargedAmount": 533.92,
+          "pcl_PaidAmount": 421.26,
+          "pcl_AllowedAmount": 421.26,
+          "adjustments": [
+            {
+              "pcla_AdjustmentGroup": "CO",
+              "pcla_AdjustmentReason": "45",
+              "pcla_AdjustmentAmount": 112.65999999999997
+            }
+          ]
+        }
+      ]
+    },
+    "claim_837": {
+      "ec_ClaimNo": "CLM-PAID-5011",
+      "ec_Amount": 533.92,
+      "ec_PayerName": "Medicare Part B",
+      "ec_PayerID": "MEDICARE",
+      "ec_InsuranceType": "Medicare",
+      "ec_ServiceDateFrom": "2025-01-29",
+      "ec_ServiceDateTo": "2025-01-29",
+      "ec_PrincipalDiagnosis": "M17.11",
+      "ec_BillProvNPI": "9337491057",
+      "ec_ClaimFrequency": "1",
+      "ec_PlaceOfService": "11",
+      "service_lines": [
+        {
+          "cd_ProcedureCode": "99214",
+          "cd_Amount": 533.92,
+          "cd_Quantity": 1,
+          "cd_PlaceOfService": "11",
+          "cd_ServiceDateFrom": "2025-01-29",
+          "cd_DiagPointer1": "1"
+        }
+      ]
+    }
+  }
+]
